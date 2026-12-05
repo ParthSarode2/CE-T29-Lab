@@ -19,3 +19,5 @@ Learning Objectives
 Conclusion
 
 This course helps me improve my computer skills and gain practical knowledge.
+
+this repository contains my computing essentials lab work
